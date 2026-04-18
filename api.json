@@ -1,0 +1,35 @@
+{
+  "services": [
+    { "name": "Стрижка" },
+    { "name": "Маникюр" },
+    { "name": "Педикюр" },
+    { "name": "Брови" },
+    { "name": "Ресницы" }
+  ],
+
+  "masters": [
+    {
+      "name": "Анна",
+      "phone": "+996 700 111 222",
+      "avatar": "https://i.pravatar.cc/100?img=1"
+    },
+    {
+      "name": "Мария",
+      "phone": "+996 700 333 444",
+      "avatar": "https://i.pravatar.cc/100?img=2"
+    },
+    {
+      "name": "Айжан",
+      "phone": "+996 700 555 666",
+      "avatar": "https://i.pravatar.cc/100?img=3"
+    }
+  ],
+
+  "times": [
+    "10:00",
+    "12:00",
+    "14:00",
+    "16:00",
+    "18:00"
+  ]
+}

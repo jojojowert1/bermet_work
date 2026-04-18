@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Beauty Studio</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">Beauty Studio</div>
+
+        <div class="nav">
+            <button onclick="goHome()">Главная</button>
+            <button onclick="showBookings()">Мои записи</button>
+            <button class="book-btn" onclick="openBooking()">Записаться</button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <section id="home">
+        <h1>Премиум Beauty Studio</h1>
+
+        <div class="about">
+            <p>Мы создаём стиль, уверенность и идеальный результат.</p>
+
+            <ul>
+                <li>✔ Сертифицированные мастера</li>
+                <li>✔ Премиум материалы</li>
+                <li>✔ Онлайн запись 24/7</li>
+                <li>✔ Стерильность и комфорт</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="myBookings" style="display:none;">
+        <h2>Ваши записи</h2>
+        <div id="bookingsList"></div>
+    </section>
+
+</main>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Онлайн запись</h2>
+
+        <div id="stepTitle"></div>
+        <div id="stepContent"></div>
+
+        <button class="close" onclick="closeModal()">Закрыть</button>
+    </div>
+</div>
+
+<footer>© 2026 Beauty Studio</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
